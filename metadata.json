@@ -1,0 +1,6 @@
+{
+  "name": "Code With AI Agent Pro",
+  "description": "Autonomous AI coding agent plugin v1.3.3+ for Acode with multi-step agent loop, checkpoints, diff hunks, 9+ providers, OAuth/device-code auth, voice STT, and live interactive workbench.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

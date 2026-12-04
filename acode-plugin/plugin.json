@@ -1,0 +1,36 @@
+{
+  "id": "acode.plugin.ai.agent.pro",
+  "name": "Code With AI Agent Pro",
+  "main": "dist/main.js",
+  "version": "1.3.3",
+  "readme": "README.md",
+  "icon": "icon.svg",
+  "files": [
+    "dist/main.js",
+    "dist/agent.css",
+    "plugin.json",
+    "README.md",
+    "icon.svg"
+  ],
+  "minVersionCode": 290,
+  "license": "MIT",
+  "changelogs": "v1.3.3: Multi-step agent loop (up to 25 steps), Plan vs Act mode, hunk-by-hunk diff review, checkpoints & restore, 9+ providers with fallback, Device Code & Loopback OAuth, Whisper/native STT voice input, AGENTS.md + .agents/skills + .agents/prompts, Health & Diagnostics panel.",
+  "keywords": [
+    "ai",
+    "agent",
+    "coding",
+    "autocomplete",
+    "ollama",
+    "claude",
+    "gemini",
+    "openai",
+    "diff",
+    "terminal"
+  ],
+  "price": 0,
+  "author": {
+    "name": "Code With AI Agent Pro Contributors",
+    "email": "support@codewithai-agent.local",
+    "url": "https://acode.app"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "code-with-ai-agent-pro",
+  "version": "1.3.3",
+  "description": "Autonomous AI coding agent plugin for Acode mobile & tablet IDE",
+  "main": "dist/main.js",
+  "type": "module",
+  "scripts": {
+    "build": "node build-plugin.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "license": "MIT"
+}
